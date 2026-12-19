@@ -94,7 +94,7 @@ Output:
 Copy a shell command for the active task being committed to the clipboard.
 
 Defaults:
-- Copies `gaa && gcam '<active label>'`
+- Copies `gaa && gcam "<active label>"`
 - Also closes task(s) using the same close behavior as `done`
 
 Options:

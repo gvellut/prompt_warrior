@@ -29,3 +29,4 @@
 ! [current command](S_tasks/W_current_command.md)
     !? [test](S_tasks/W.A_test.md)
 ! [commit](S_tasks/X_commit.md)
+! [double quote](S_tasks/Y_double_quote.md)

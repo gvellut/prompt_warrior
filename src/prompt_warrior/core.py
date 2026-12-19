@@ -809,15 +809,15 @@ def build_commit_command(
         command_parts.append(normalized_add_all)
     if normalized_commit:
         command_parts.append(
-            f"{normalized_commit} {_always_single_quote_shell(task_label)}"
+            f"{normalized_commit} {_always_double_quote_shell(task_label)}"
         )
 
     return " && ".join(command_parts)
 
 
-def _always_single_quote_shell(value: str) -> str:
-    escaped_value = value.replace("'", "'\"'\"'")
-    return f"'{escaped_value}'"
+def _always_double_quote_shell(value: str) -> str:
+    escaped_value = re.sub(r'([\\"$`])', r"\\\1", value)
+    return f'"{escaped_value}"'
 
 
 def delete_task_block(document: WorkDocument, task_index: int) -> list[str]:
